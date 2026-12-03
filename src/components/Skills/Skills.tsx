@@ -28,7 +28,7 @@ const Skills = () => {
         </PromptLine>
 
         <SkillsIntro>
-          Competências em desenvolvimento de APIs, automação de processos e integração de sistemas, com experiência complementar em interfaces web e bancos de dados.
+          Python e Node.js para APIs, integrações e automações RPA. Experiência profissional com rotinas de saúde ocupacional e projetos com pagamentos, aplicações desktop, interfaces web e bancos de dados relacionais.
         </SkillsIntro>
  
         <SkillsGrid>
